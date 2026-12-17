@@ -7,8 +7,13 @@ namespace TwelveDaysTask
         static void Main(string[] args)
         {
             string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
-            int day = 3;
+            int day = 1;
             Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+
+            for (day = 12; day <0; day--)
+            {
+                Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            }
 
             //For a given input n, output the gift given on that day
             //For a given input n, output all the gifts for a given day
@@ -29,3 +34,4 @@ namespace TwelveDaysTask
         }
     }
 }
+
